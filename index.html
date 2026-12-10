@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#090d20">
+<meta name="description" content="TRANSION WAR — Minecraft 1.20.1 Forge">
+<title>TRANSION WAR | Minecraft Server</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="ambient"></div>
+<header class="topbar">
+  <a class="brand" href="#"><span class="brand-mark">TW</span><span>TRANSION <b>WAR</b></span></a>
+  <nav><a href="#about" data-i18n="navAbout">About</a><a href="#mods" data-i18n="navMods">Mods</a><a href="#deps" data-i18n="navDeps">Dependencies</a><a href="#rules" data-i18n="navRules">Rules</a></nav>
+  <div class="top-actions">
+    <select id="language" aria-label="Language">
+      <option value="fa">🇮🇷 Persian</option><option value="en">🇬🇧 English</option><option value="ru">🇷🇺 Русский</option><option value="de">🇩🇪 Deutsch</option>
+    </select>
+    <button class="menu-btn" id="menuBtn" aria-label="Menu">☰</button>
+  </div>
+</header>
+<main>
+<section class="hero">
+  <div class="hero-copy">
+    <div class="eyebrow"><span class="pulse"></span><span data-i18n="eyebrow">A world of battle, unity and survival</span></div>
+    <h1>TRANSION<br><span>WAR</span></h1>
+    <p data-i18n="heroText">Enter the battlefield, build your team and fight for victory. Your adventure starts here.</p>
+    <div class="hero-buttons"><a class="btn primary" href="#connect" data-i18n="join">Join Server</a><a class="btn ghost" href="#about" data-i18n="discover">Discover More</a></div>
+    <div class="version"><span data-i18n="versionLabel">SERVER VERSION</span><b>Minecraft Java 1.20.1</b><i>FORGE</i></div>
+  </div>
+  <div class="hero-art" aria-hidden="true"><div class="orbit orbit1"></div><div class="orbit orbit2"></div><div class="core"><div class="crosshair">✣</div><strong>TW</strong><small>WAR ZONE</small></div><div class="float-tag tag-a">⚔ COMBAT</div><div class="float-tag tag-b">◆ SURVIVAL</div></div>
+</section>
+<section class="connect panel" id="connect">
+  <div><div class="eyebrow" data-i18n="connectLabel">READY TO JOIN?</div><h2 data-i18n="serverAddress">Server Address</h2><p class="muted" data-i18n="copyHint">Click the button to copy the address.</p></div>
+  <div class="address-wrap"><code id="serverIp">transionwarseason2.aternos.me:57078</code><button class="btn primary" id="copyBtn" data-i18n="copy">Copy Address</button></div>
+</section>
+<section class="section" id="about"><div class="section-heading"><span class="eyebrow">01 / TRANSION</span><h2 data-i18n="aboutTitle">A Battle Beyond Minecraft</h2></div><p class="section-text" data-i18n="aboutText">Team up with friends, build strategies and experience Minecraft on a different kind of battlefield.</p>
+<div class="feature-grid"><article class="feature"><span>⚔</span><h3 data-i18n="f1Title">Team Battles</h3><p data-i18n="f1Text">Coordinate with your teammates and plan your way to victory.</p></article><article class="feature"><span>✦</span><h3 data-i18n="f2Title">Forge Experience</h3><p data-i18n="f2Text">Built for Minecraft Java 1.20.1 with the Forge mod loader.</p></article><article class="feature"><span>◈</span><h3 data-i18n="f3Title">Player Community</h3><p data-i18n="f3Text">Join the community and start your adventure.</p></article></div></section>
+<section class="section" id="mods"><div class="section-heading"><span class="eyebrow">02 / MODPACK</span><h2 data-i18n="modsTitle">Installed Mods</h2></div><p class="section-text" data-i18n="modsIntro">Main gameplay mods included in the server pack.</p><div class="dependency-grid"><article class="dependency"><div class="dep-icon">S</div><div><h3>Superb Warfare</h3><p data-i18n="sbwVersion">Version 0.8.9-hotfix2 · Minecraft 1.20.1 · Forge</p></div><span class="dep-tag" data-i18n="mainMod">MAIN MOD</span></article><article class="dependency"><div class="dep-icon">A</div><div><h3>AshVehicle</h3><p data-i18n="ashVersion">Version not specified</p></div><span class="dep-tag" data-i18n="mainMod">MAIN MOD</span></article></div></section>
+<section class="section" id="deps"><div class="section-heading"><span class="eyebrow">03 / INSTALLATION</span><h2 data-i18n="depsTitle">Mod Dependencies</h2></div><p class="section-text" data-i18n="depsIntro">Install the following dependencies using versions compatible with the server.</p>
+<div class="dependency-grid"><article class="dependency"><div class="dep-icon">K</div><div><h3>Kotlin for Forge <small class="mod-version">4.3.0</small></h3><p data-i18n="kotlinText">Dependency library required by the related mods.</p></div><span class="dep-tag" data-i18n="dependency">DEPENDENCY</span></article><article class="dependency"><div class="dep-icon">G</div><div><h3>GeckoLib <small class="mod-version">4.4.6</small></h3><p data-i18n="geckoText">Animation library; version used by this server.</p></div><span class="dep-tag" data-i18n="dependency">DEPENDENCY</span></article></div></section>
+<section class="section rules-section" id="rules"><div class="section-heading"><span class="eyebrow">04 / CODE</span><h2 data-i18n="rulesTitle">Battlefield Rules</h2></div><div class="rules-list"><div><b>01</b><span data-i18n="r1">Respect other players.</span></div><div><b>02</b><span data-i18n="r2">Do not use cheats or exploit bugs.</span></div><div><b>03</b><span data-i18n="r3">Do not grief or intentionally disrupt others.</span></div><div><b>04</b><span data-i18n="r4">Follow the staff team instructions.</span></div></div></section>
+
+<section class="section owner-section" id="owner"><div class="section-heading"><span class="eyebrow">05 / CONTACT</span><h2 data-i18n="ownerTitle">Server Owner</h2></div><div class="owner-card"><div class="owner-icon">✦</div><div><h3 data-i18n="ownerLabel">Owner on Rubika</h3><p class="owner-id">@this_a_WEXUR</p><p class="owner-hint" data-i18n="ownerHint">Contact the server owner on Rubika.</p></div><span class="dep-tag">RUBIKA</span></div></section>
+</main>
+<footer><a class="brand" href="#"><span class="brand-mark">TW</span><span>TRANSION <b>WAR</b></span></a><span data-i18n="footer">Built for the battlefield. © TRANSION WAR</span></footer>
+
+<div class="toast" id="toast" role="status"></div>
+<script src="app.js"></script>
+</body></html>
